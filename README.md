@@ -8,18 +8,18 @@ Sou Cientista de Dados focado em transformar dados complexos em insights acioná
 
 ### 🛠️ Tecnologias & Ferramentas
 
-**Linguagens & Ecossistema Python**
+**Linguagens & Ecossistema Python**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 
-**Visualização de Dados & Business Intelligence**
+**Visualização de Dados & Business Intelligence**  
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
 
-**Modelagem & Análise**
+**Modelagem & Estratégia**  
 ![Estatística](https://img.shields.io/badge/Estatística_Aplicada-4B8BBE?style=for-the-badge&logo=google-analytics&logoColor=white)
 ![Tomada de Decisão](https://img.shields.io/badge/Suporte_a_Decisão-005A9C?style=for-the-badge)
 
@@ -27,5 +27,6 @@ Sou Cientista de Dados focado em transformar dados complexos em insights acioná
 
 ### 🌐 Conecte-se comigo
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://[www.linkedin.com/in/SEU_LINKEDIN_AQUI](https://www.linkedin.com/in/juan-cesnik-ramin-78487b18b/)
-[![Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:juances2013&#64;hotmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-cesnik-ramin-78487b18b/)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[![Hotmail/Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:juances2013&#64;hotmail.com)
